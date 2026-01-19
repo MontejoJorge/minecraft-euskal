@@ -1,1 +1,4 @@
-signs: []
+signs:
+- HubWorld,6.0,-60.0,0.0,test
+slots:
+- test,SurvivalGamesWorld
