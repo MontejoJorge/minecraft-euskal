@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:red_wool": 21,
+      "minecraft:glass": 1,
+      "minecraft:stone_bricks": 4
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1,
+      "minecraft:walk_one_cm": 18800,
+      "minecraft:leave_game": 8,
+      "minecraft:walk_under_water_one_cm": 88,
+      "minecraft:damage_taken": 1400,
+      "minecraft:play_time": 61992,
+      "minecraft:jump": 43,
+      "minecraft:time_since_death": 0,
+      "minecraft:sprint_one_cm": 8139,
+      "minecraft:open_chest": 8,
+      "minecraft:fall_one_cm": 7635,
+      "minecraft:total_world_time": 62079,
+      "minecraft:fly_one_cm": 765753,
+      "minecraft:walk_on_water_one_cm": 317,
+      "minecraft:crouch_one_cm": 814,
+      "minecraft:sneak_time": 2380,
+      "minecraft:climb_one_cm": 16,
+      "minecraft:deaths": 6
+    }
+  },
+  "DataVersion": 4671
+}

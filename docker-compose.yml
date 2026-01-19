@@ -1,0 +1,11 @@
+services:
+  minecraft:
+    container_name: minecraft-euskal
+    image: eclipse-temurin:21.0.9_10-jre-noble
+    user: 1000:1000
+    ports:
+      - 25565:25565
+    volumes:
+      - ./server:/minecraft-euskal
+    working_dir: /minecraft-euskal
+    command: java -Xms2G -Xmx2G -jar paper-1.21.11-98.jar --nogui
