@@ -8,4 +8,4 @@ services:
     volumes:
       - ./server:/minecraft-euskal
     working_dir: /minecraft-euskal
-    command: java -Xms2G -Xmx2G -jar paper-1.21.11-98.jar --nogui
+    command: java -Xms2G -Xmx4G -jar paper-1.21.11-98.jar --nogui
