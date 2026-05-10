@@ -57,7 +57,7 @@ border:
   # Border size in blocks, use size bigger than arena for no border, (default: 700)
   size: 700
   # Time in seconds after which border starts shrinking, use any time higher than game-time for no border, (default: 180)
-  start-time: 180
+  start-time: 360
   # Time in seconds after which border stops shrinking (default: 780)
   end-time: 780
   # Final border size in blocks, use size bigger than arena for no border, (default: 40)

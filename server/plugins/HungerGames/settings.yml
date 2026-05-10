@@ -1,9 +1,9 @@
-lobby-world: world
-tips: true
+lobby-world: HubWorld
+tips: false
 whitelist-worlds: false
 ignored-worlds:
-- world_nether
-- world_the_end
+- HubWorld_nether
+- HubWorld_the_end
 reset-world: false
 spectating: true
 custom-teams: false
