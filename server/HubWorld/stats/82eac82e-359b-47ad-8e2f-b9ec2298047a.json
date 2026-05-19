@@ -1,0 +1,45 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:compass": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone_sword": 7,
+      "minecraft:trident": 7,
+      "minecraft:crossbow": 3,
+      "minecraft:bow": 4
+    },
+    "minecraft:dropped": {
+      "minecraft:compass": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 10369,
+      "minecraft:walk_one_cm": 29944,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 292,
+      "minecraft:damage_taken": 425,
+      "minecraft:damage_dealt": 67,
+      "minecraft:play_time": 13406,
+      "minecraft:open_shulker_box": 4,
+      "minecraft:jump": 235,
+      "minecraft:time_since_death": 10368,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 84265,
+      "minecraft:open_chest": 12,
+      "minecraft:fall_one_cm": 3975,
+      "minecraft:swim_one_cm": 3497,
+      "minecraft:total_world_time": 13406,
+      "minecraft:fly_one_cm": 29498,
+      "minecraft:walk_on_water_one_cm": 1436,
+      "minecraft:crouch_one_cm": 1339,
+      "minecraft:sneak_time": 382,
+      "minecraft:climb_one_cm": 1338,
+      "minecraft:deaths": 1,
+      "minecraft:player_kills": 1
+    }
+  },
+  "DataVersion": 4671
+}

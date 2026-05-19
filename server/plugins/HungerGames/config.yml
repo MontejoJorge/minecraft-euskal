@@ -17,7 +17,7 @@ players-per-team: 1
 # Length of the game in seconds (default: 900), do not set to lower than 1
 game-time: 900
 # Length of the countdown before game in seconds, use less than 5 for no countdown
-countdown: 20
+countdown: 10
 # Length of the grace period (time after which PvP is enabled) in seconds, use 0 for no grace period,(default: 30)
 grace-period: 30
 # Interval of supplydrops landing inside the map in seconds, use any time higher than game-time for no supplydrops, (default: 30)
@@ -89,12 +89,12 @@ bedrock-buff:
 # Applying temporary buffs for killing players
 killer-effects:
   - effect: DAMAGE_RESISTANCE # Effect type according to bukkit enum
-    duration: 300 # Duration in ticks, 20 ticks = 1 second
+    duration: 0 # Duration in ticks, 20 ticks = 1 second
     level: 0 # Effect level, 0 for base level
   - effect: REGENERATION
-    duration: 600
+    duration: 0
     level: 0
   - effect: ABSORPTION
-    duration: 300
+    duration: 0
     level: 0
 # For the complete list of available potion effects, see https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html

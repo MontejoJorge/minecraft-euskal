@@ -3,9 +3,17 @@
 #Link for getting enchantment names https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
 
 chest-items:
-  - type: WOODEN_SWORD
+  - type: STONE_SWORD
     amount: 1
-    weight: 2
+    weight: 3
+
+  - type: STONE_AXE
+    amount: 1
+    weight: 3
+
+  - type: IRON_SWORD
+    amount: 1
+    weight: 1
 
   - type: CHAINMAIL_HELMET
     amount: 1
@@ -25,43 +33,19 @@ chest-items:
 
   - type: LEATHER_HELMET
     amount: 1
-    weight: 1
+    weight: 3
 
   - type: LEATHER_CHESTPLATE
     amount: 1
-    weight: 1
+    weight: 3
 
   - type: LEATHER_LEGGINGS
     amount: 1
-    weight: 1
+    weight: 3
 
   - type: LEATHER_BOOTS
     amount: 1
-    weight: 1
-
-  - type: GOLDEN_HELMET
-    amount: 1
-    weight: 1
-
-  - type: GOLDEN_CHESTPLATE
-    amount: 1
-    weight: 1
-
-  - type: GOLDEN_LEGGINGS
-    amount: 1
-    weight: 1
-
-  - type: GOLDEN_BOOTS
-    amount: 1
-    weight: 1
-
-  - type: STONE_SWORD
-    amount: 1
-    weight: 2
-
-  - type: STONE_AXE
-    amount: 1
-    weight: 2
+    weight: 3
 
   - type: SHIELD
     amount: 1
@@ -73,62 +57,70 @@ chest-items:
 
   - type: CROSSBOW
     amount: 1
-    weight: 2
+    weight: 1
 
   - type: ARROW
     amount:
-      min: 8
-      max: 16
-    weight: 2
-
-  - type: MILK_BUCKET
-    amount: 1
-    weight: 2
+      min: 10
+      max: 24
+    weight: 3
 
   - type: COOKED_PORKCHOP
-    amount: 4
+    amount:
+      min: 3
+      max: 6
     weight: 3
 
   - type: COOKED_BEEF
-    amount: 4
+    amount:
+      min: 3
+      max: 6
     weight: 3
 
   - type: BREAD
-    amount: 4
+    amount:
+      min: 3
+      max: 6
     weight: 3
 
-  - type: COMPASS
+  - type: COOKED_CHICKEN
+    amount:
+      min: 3
+      max: 5
+    weight: 3
+
+  - type: MILK_BUCKET
     amount: 1
-    weight: 2
+    weight: 1
 
   - type: ENDER_PEARL
     amount: 1
-    weight: 2
+    weight: 1
 
 trapped-chest-items:
   - type: IRON_SWORD
     amount: 1
-    weight: 1
+    weight: 2
 
   - type: IRON_AXE
     amount: 1
-    weight: 1
+    weight: 2
 
   - type: IRON_HELMET
     amount: 1
-    weight: 1
+    weight: 2
 
   - type: IRON_CHESTPLATE
     amount: 1
-    weight: 1
+    weight: 2
 
   - type: IRON_LEGGINGS
     amount: 1
-    weight: 1
+    weight: 2
 
   - type: IRON_BOOTS
     amount: 1
-    weight: 1
+    weight: 2
 
   - type: SHIELD
     amount: 1
@@ -143,24 +135,34 @@ trapped-chest-items:
     weight: 2
 
   - type: SPECTRAL_ARROW
-    amount: 8
-    weight: 1
+    amount:
+      min: 8
+      max: 16
+    weight: 2
 
   - type: ARROW
-    amount: 16
-    weight: 1
+    amount:
+      min: 16
+      max: 32
+    weight: 2
 
   - type: COOKED_COD
-    amount: 4
+    amount:
+      min: 3
+      max: 6
+    weight: 2
+
+  - type: GOLDEN_CARROT
+    amount:
+      min: 2
+      max: 4
     weight: 2
 
   - type: ENDER_PEARL
-    weight: 1
-    amount: 1
-
-  - type: COMPASS
-    amount: 1
-    weight: 1
+    amount:
+      min: 1
+      max: 2
+    weight: 2
 
   - type: POTION
     weight: 2
@@ -168,9 +170,14 @@ trapped-chest-items:
     level: 2
 
   - type: POTION
-    weight: 1
+    weight: 2
     potion-type: JUMP
     level: 2
+
+  - type: POTION
+    weight: 2
+    potion-type: INSTANT_HEAL
+    level: 1
 
   - type: SPLASH_POTION
     weight: 2
@@ -182,6 +189,10 @@ trapped-chest-items:
     potion-type: JUMP
     level: 2
 
+  - type: SPLASH_POTION
+    weight: 1
+    potion-type: WEAKNESS
+    level: 1
 
 barrel-items:
   - type: IRON_HELMET
@@ -231,7 +242,7 @@ barrel-items:
     weight: 2
     enchantments:
       - type: POWER
-        level: 2
+        level: 3
 
   - type: CROSSBOW
     amount: 1
@@ -240,42 +251,51 @@ barrel-items:
       - type: QUICK_CHARGE
         level: 2
 
+  - type: DIAMOND_SWORD
+    amount: 1
+    weight: 1
+
+  - type: DIAMOND_AXE
+    amount: 1
+    weight: 1
+
   - type: GOLDEN_APPLE
     amount: 1
     weight: 3
 
   - type: SPECTRAL_ARROW
     amount: 16
-    weight: 1
+    weight: 2
+
+  - type: ENDER_PEARL
+    amount:
+      min: 1
+      max: 2
+    weight: 2
 
   - type: POTION
-    weight: 1
+    weight: 2
     potion-type: SPEED
     level: 2
 
   - type: POTION
-    weight: 1
-    potion-type: JUMP
+    weight: 2
+    potion-type: INSTANT_HEAL
     level: 2
 
   - type: POTION
     weight: 1
+    potion-type: STRENGTH
+    level: 1
+
+  - type: SPLASH_POTION
+    weight: 2
     potion-type: INSTANT_HEAL
     level: 2
 
   - type: SPLASH_POTION
     weight: 1
-    potion-type: INSTANT_HEAL
-    level: 2
-
-  - type: SPLASH_POTION
-    weight: 1
     potion-type: SPEED
-    level: 2
-
-  - type: SPLASH_POTION
-    weight: 1
-    potion-type: JUMP
     level: 2
 
   - type: SPLASH_POTION
@@ -296,37 +316,14 @@ barrel-items:
     amount: 4
     weight: 3
 
-  - type: FIREWORK_ROCKET
-    weight: 3
-    amount: 16
-    power: 1
-    effects:
-      - type: BALL
-        colors:
-          - RED
-          - BLUE
-        fade-colors:
-          - WHITE
-        flicker: true
-        trail: false
-
 supply-drop-items:
-  - type: ELYTRA
-    amount: 1
-    weight: 1
-    enchantments:
-      - type: UNBREAKING
-        level: 3
-      - type: BINDING_CURSE
-        level: 1
-
   - type: POTION
     weight: 1
     potion-type: TURTLE_MASTER
     level: 2
 
   - type: POTION
-    weight: 1
+    weight: 2
     potion-type: STRENGTH
     level: 2
 
@@ -341,7 +338,7 @@ supply-drop-items:
     level: 2
 
   - type: SPLASH_POTION
-    weight: 1
+    weight: 2
     potion-type: STRENGTH
     level: 2
 
@@ -394,10 +391,16 @@ supply-drop-items:
   - type: DIAMOND_AXE
     amount: 1
     weight: 2
+    enchantments:
+      - type: SHARPNESS
+        level: 3
 
   - type: DIAMOND_SWORD
     amount: 1
     weight: 2
+    enchantments:
+      - type: SHARPNESS
+        level: 3
 
   - type: BOW
     amount: 1
@@ -407,6 +410,8 @@ supply-drop-items:
         level: 1
       - type: PUNCH
         level: 2
+      - type: POWER
+        level: 3
 
   - type: CROSSBOW
     amount: 1
@@ -424,18 +429,30 @@ supply-drop-items:
   - type: DIAMOND_HELMET
     amount: 1
     weight: 3
+    enchantments:
+      - type: PROTECTION
+        level: 3
 
   - type: DIAMOND_CHESTPLATE
     amount: 1
     weight: 3
+    enchantments:
+      - type: PROTECTION
+        level: 3
 
   - type: DIAMOND_LEGGINGS
     amount: 1
     weight: 3
+    enchantments:
+      - type: PROTECTION
+        level: 3
 
   - type: DIAMOND_BOOTS
     amount: 1
     weight: 3
+    enchantments:
+      - type: PROTECTION
+        level: 3
 
   - type: ENCHANTED_BOOK
     amount: 1
@@ -471,65 +488,3 @@ supply-drop-items:
     enchantments:
       - type: QUICK_CHARGE
         level: 3
-
-  - type: FIREWORK_ROCKET
-    weight: 3
-    amount: 16
-    power: 1
-    effects:
-      - type: BALL
-        colors:
-          - RED
-          - BLUE
-        fade-colors:
-          - WHITE
-        flicker: true
-        trail: false
-      - type: BALL
-        colors:
-          - RED
-          - BLUE
-        fade-colors:
-          - WHITE
-        flicker: true
-        trail: false
-      - type: BALL
-        colors:
-          - RED
-          - BLUE
-        fade-colors:
-          - WHITE
-        flicker: true
-        trail: false
-      - type: BALL
-        colors:
-          - RED
-          - BLUE
-        fade-colors:
-          - WHITE
-        flicker: true
-        trail: false
-      - type: BALL
-        colors:
-          - RED
-          - BLUE
-        fade-colors:
-          - WHITE
-        flicker: true
-        trail: false
-      - type: BALL
-        colors:
-          - RED
-          - BLUE
-        fade-colors:
-          - WHITE
-        flicker: true
-        trail: false
-      - type: BALL
-        colors:
-          - RED
-          - BLUE
-        fade-colors:
-          - WHITE
-        flicker: true
-        trail: false
